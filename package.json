@@ -1,0 +1,16 @@
+{
+  "name": "g3q-quiz-automation",
+  "version": "1.0.0",
+  "description": "Playwright + Gemini AI automation for quiz.g3q.ai",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "loop": "node src/loop.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.0"
+  }
+}
